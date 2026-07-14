@@ -1,0 +1,12 @@
+[Unit]
+Description=Enable ES8336 headphone output on Jasper Lake (sof-essx8336)
+After=pulseaudio.service
+Requires=pulseaudio.service
+
+[Service]
+Type=oneshot
+ExecStart=/usr/local/bin/essx8336-audio-fix.sh
+RemainAfterExit=yes
+
+[Install]
+WantedBy=default.target

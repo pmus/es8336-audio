@@ -1,0 +1,6 @@
+#!/bin/sh
+set -e
+for d in /home/*/.config/systemd/user/default.target.wants; do
+    rm -f "$d/essx8336-audio-fix.service" || true
+done
+update-initramfs -u || true

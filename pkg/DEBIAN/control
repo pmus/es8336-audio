@@ -1,0 +1,12 @@
+Package: jasperlake-es8336-audio-fix
+Version: 1.0
+Section: sound
+Priority: optional
+Architecture: all
+Depends: alsa-utils, initramfs-tools, python3
+Maintainer: pmus <pmus@localhost>
+Description: Fix analog audio for Intel Jasper Lake + ES8336 (sof-essx8336)
+ Installs matching SOF v2.2.5 firmware and the JSL ES8336 topology files
+ (Ubuntu 22.04's firmware-sof-signed v2.0 is missing the topology), the
+ ES8336 UCM profile, and a login-time systemd user service that enables the
+ headphone DAPM path (the UCM profile does not load on alsa-lib 1.2.6.1).
